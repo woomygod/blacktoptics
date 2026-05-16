@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+  <!-- Left: solid black prism triangle pointing right -->
+  <polygon points="0,4 50,50 0,96" fill="currentColor" />
+  <!-- Right: RGB-split triangle pointing left (dispersed light) -->
+  <polygon points="100,4 50,50 100,35" fill="#ED1C24" />
+  <polygon points="100,35 50,50 100,65" fill="#00A651" />
+  <polygon points="100,65 50,50 100,96" fill="#00AEEF" />
+</svg>
